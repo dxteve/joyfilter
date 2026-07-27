@@ -1,0 +1,13 @@
+[Unit]
+Description=JoyFilter - DragonRise to virtual gamepad bridge for Cemu
+After=default.target
+
+[Service]
+Type=simple
+# Edit this path to wherever you place the project:
+ExecStart=/usr/bin/python3 %h/joyfilter/joyfilter.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
